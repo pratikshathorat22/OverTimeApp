@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OT App</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Over Time App</h2>
+
+  <div class="row">
+    <label>Date</label>
+    <input type="date" id="date" placeholder="select date">
+  </div>
+
+  <p id="day"></p>
+
+  <div class="status">
+    <label class="present">
+      <input type="radio" name="status" value="Present" checked> Present
+    </label>
+    <label class="absent">
+      <input type="radio" name="status" value="Absent"> Absent
+    </label>
+  </div>
+
+  <div class="time">
+    <input type="number" id="hours" placeholder="Hours" min="0">
+    <input type="number" id="minutes" placeholder="Minutes" min="0" max="59">
+  </div>
+
+  <button id="saveBtn"   onclick="saveOT()">Save OT</button>
+
+  <h3>Month</h3>
+  <select id="month" onchange="render()"></select>
+
+  <div id="records"></div>
+
+  <div class="summary">
+    <p>Total Present: <span id="presentCount">0</span></p>
+    <p>Total Absent: <span id="absentCount">0</span></p>
+    <p>Total OT: <span id="totalOT">0h 0m</span></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+</body>
+</html>

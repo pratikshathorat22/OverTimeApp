@@ -1,0 +1,117 @@
+body {
+  font-family: Arial;
+  background: #f4f6f8;
+}
+
+.container {
+  width: 350px;
+  background: white;
+  margin: auto;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.row label {
+  display: block;
+  text-align: left;
+  margin-top: 10px;
+}
+
+input, button, select {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0;
+}
+
+button {
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.status {
+  display: flex;
+  justify-content: space-around;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.present { color: green; }
+.absent { color: red; }
+
+.time {
+  display: flex;
+  gap: 10px;
+}
+
+.time input {
+  width: 48%;
+}
+
+.record {
+  text-align: left;
+  margin: 10px 0;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
+
+.recordTitle {
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.line {
+  border-bottom: 1px solid #000;
+  margin-bottom: 5px;
+}
+
+.recordItem {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px 0;
+}
+
+.btns {
+  display: flex;
+  gap: 5px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.edit-btn {
+  background: blue;
+  color: white;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 5px;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 5px;
+}
+
+.summary {
+  margin-top: 20px;
+  text-align: left;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+}
+.present-day {
+  background: #4CAF50 !important;
+  color: white !important;
+  border-radius: 50%;
+}
+
+.absent-day {
+  background: #F44336 !important;
+  color: white !important;
+  border-radius: 50%;
+}
